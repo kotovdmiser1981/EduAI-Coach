@@ -184,10 +184,9 @@ which tesseract
 
 ### 1. Клонирование репозитория
 
-После публикации проекта замените `ВАШ_АККАУНТ` на имя своего GitHub-аккаунта:
 
 ```bash
-git clone https://github.com/ВАШ_АККАУНТ/EduAI-Coach.git
+git clone https://github.com/kotovdmiser1981/EduAI-Coach.git
 cd EduAI-Coach
 ```
 
